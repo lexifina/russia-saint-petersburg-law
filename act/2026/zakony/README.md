@@ -1,6 +1,6 @@
 # Saint Petersburg: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 33 versions, from 2026-01-28 (latest in force: 2026-11-25) · <http://publication.pravo.gov.ru/documents/block/region78>
+Законы 2026 · 34 versions, from 2026-01-28 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region78>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -121,6 +121,7 @@
 | Закон № 735-119 | [735-119.md](735-119.md) | 1 | 2026-11-23 |
 | Закон № 741-116 | [741-116.md](741-116.md) | 1 | 2026-11-23 |
 | Закон № 75-13 | [75-13.md](75-13.md) | 1 | 2026-02-26 |
+| Закон № 759-124 | [759-124.md](759-124.md) | 1 | 2026-11-30 |
 | Закон № 79-14 | [79-14.md](79-14.md) | 1 | 2026-02-26 |
 | Закон № 90-15 | [90-15.md](90-15.md) | 1 | 2026-03-10 |
 | Закон № 92-16 | [92-16.md](92-16.md) | 1 | 2026-03-10 |
