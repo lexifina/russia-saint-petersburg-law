@@ -6,6 +6,6 @@ How global-law watches every country's sources: [global-law WATCHING.md](https:/
 
 | Source | What is read | Folders | How often | Last read | State |
 | --- | --- | --- | --- | --- | --- |
-| [Saint Petersburg: Official Internet Portal of Legal Information (region78)](http://publication.pravo.gov.ru/documents/block/region78) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-05 06:11 UTC | watched |
+| [Saint Petersburg: Official Internet Portal of Legal Information (region78)](http://publication.pravo.gov.ru/documents/block/region78) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-06 06:02 UTC | watched |
 
 Sources are read within their robots.txt and terms, with pauses between requests.
