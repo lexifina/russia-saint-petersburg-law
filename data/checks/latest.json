@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:20:13Z",
+ "generated": "2026-12-08T06:21:07Z",
  "latest": {
   "pravo-saint-petersburg|russia/saint-petersburg/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1724,
     "source_in_scope": 1724
    },
-   "check_id": "ru-pravo-saint-petersburg-20261207T055757Z",
+   "check_id": "ru-pravo-saint-petersburg-20261208T055747Z",
    "commits": null,
    "corpus": "russia/saint-petersburg/acts",
    "error": null,
-   "finished": "2026-12-07T05:58:42Z",
+   "finished": "2026-12-08T05:58:31Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region78: 1724 law-type documents listed (every page read); 1724 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1724 law-type documents in block region78; newest published 2026-12-04",
    "source": "pravo-saint-petersburg",
-   "started": "2026-12-07T05:57:57Z",
+   "started": "2026-12-08T05:57:47Z",
    "unexplained": 0,
    "update": {
     "parts": []
