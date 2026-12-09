@@ -4354,12 +4354,21 @@
     },
     {
      "from": "2026-12-04",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-07",
+     "status": "replaced",
      "text_as_of": null,
      "units": 127,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region78",
      "sha256": "ad09d8f593df2b9a5c368e0c75f7de78b6227b75f5fd8eae2fc69621ead50caa"
+    },
+    {
+     "from": "2026-12-08",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 132,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region78",
+     "sha256": "d8d3c70730a70564c94f73b991f2fe3779142ce70d15b0ffd4f794d281d89cc5"
     }
    ]
   }
